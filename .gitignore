@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Temporary / local extraction artifacts (never commit raw session data)
+*.log
+*.tmp
+.env
+*cookies*.json
+*cookies*.txt
+*token*.json
+*token*.txt
+*session*.json
+*session*.txt
+cookies.db
+session.db
+raw_submissions.json
+problem_metadata.json
+compile_check_tmp/

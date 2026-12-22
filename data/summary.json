@@ -1,0 +1,371 @@
+{
+  "leetcode_profile": "https://leetcode.com/u/abhaypratapsinghpaliwal/",
+  "github_repository": "https://github.com/Abhay-1355r/Leetcode_journey-",
+  "journey_start_date": "2026-01-05",
+  "latest_submission_date": "2026-12-22",
+  "date_timezone": "UTC",
+  "first_recorded_problem": {
+    "problem_id": 704,
+    "title": "Binary Search",
+    "submission_date": "2026-01-05"
+  },
+  "latest_recorded_problem": {
+    "problem_id": 485,
+    "title": "Max Consecutive Ones",
+    "submission_date": "2026-12-22"
+  },
+  "total_raw_submissions": 334,
+  "total_accepted_submissions": 224,
+  "total_non_accepted_submissions": 110,
+  "acceptance_rate_percent": 67.1,
+  "unique_problems_solved": 183,
+  "archived_solution_files": 188,
+  "missing_accepted_solutions": 0,
+  "difficulty_breakdown": {
+    "Easy": 59,
+    "Medium": 106,
+    "Hard": 18
+  },
+  "language_breakdown_files": {
+    "C++": 183,
+    "C": 5
+  },
+  "problems_solved_per_language": {
+    "C++": 183,
+    "C": 5
+  },
+  "total_active_days_utc": 80,
+  "archived_commit_dates_utc": 76,
+  "max_streak_days_utc": 7,
+  "non_accepted_status_breakdown": {
+    "Runtime Error": 24,
+    "Wrong Answer": 72,
+    "Compile Error": 3,
+    "Memory Limit Exceeded": 3,
+    "Time Limit Exceeded": 8
+  },
+  "attempting_problems": [
+    {
+      "problem_id": 120,
+      "title": "Triangle",
+      "difficulty": "Medium",
+      "title_slug": "triangle"
+    }
+  ],
+  "monthly_activity_archived_files": {
+    "2026-01": 21,
+    "2026-02": 8,
+    "2026-03": 15,
+    "2026-04": 19,
+    "2026-05": 12,
+    "2026-06": 60,
+    "2026-07": 34,
+    "2026-08": 11,
+    "2026-09": 4,
+    "2026-10": 1,
+    "2026-11": 2,
+    "2026-12": 1
+  },
+  "top_topics": [
+    {
+      "topic": "Array",
+      "count": 79
+    },
+    {
+      "topic": "String",
+      "count": 40
+    },
+    {
+      "topic": "Depth-First Search",
+      "count": 39
+    },
+    {
+      "topic": "Hash Table",
+      "count": 36
+    },
+    {
+      "topic": "Tree",
+      "count": 35
+    },
+    {
+      "topic": "Binary Tree",
+      "count": 35
+    },
+    {
+      "topic": "Breadth-First Search",
+      "count": 31
+    },
+    {
+      "topic": "Dynamic Programming",
+      "count": 25
+    },
+    {
+      "topic": "Stack",
+      "count": 22
+    },
+    {
+      "topic": "Two Pointers",
+      "count": 20
+    },
+    {
+      "topic": "Math",
+      "count": 18
+    },
+    {
+      "topic": "Sorting",
+      "count": 16
+    },
+    {
+      "topic": "Binary Search",
+      "count": 14
+    },
+    {
+      "topic": "Greedy",
+      "count": 14
+    },
+    {
+      "topic": "Linked List",
+      "count": 13
+    },
+    {
+      "topic": "Heap (Priority Queue)",
+      "count": 11
+    },
+    {
+      "topic": "Sliding Window",
+      "count": 11
+    },
+    {
+      "topic": "Binary Search Tree",
+      "count": 11
+    },
+    {
+      "topic": "Graph Theory",
+      "count": 11
+    },
+    {
+      "topic": "Matrix",
+      "count": 11
+    },
+    {
+      "topic": "Union-Find",
+      "count": 10
+    },
+    {
+      "topic": "Backtracking",
+      "count": 9
+    },
+    {
+      "topic": "Monotonic Stack",
+      "count": 9
+    },
+    {
+      "topic": "Counting",
+      "count": 7
+    },
+    {
+      "topic": "Recursion",
+      "count": 7
+    },
+    {
+      "topic": "Design",
+      "count": 7
+    },
+    {
+      "topic": "Divide and Conquer",
+      "count": 6
+    },
+    {
+      "topic": "Bit Manipulation",
+      "count": 6
+    },
+    {
+      "topic": "Prefix Sum",
+      "count": 6
+    },
+    {
+      "topic": "Bracket Sequences",
+      "count": 5
+    },
+    {
+      "topic": "String Matching",
+      "count": 5
+    },
+    {
+      "topic": "Z Algorithm",
+      "count": 4
+    },
+    {
+      "topic": "Knuth–Morris–Pratt Algorithm",
+      "count": 4
+    },
+    {
+      "topic": "Shortest Path",
+      "count": 4
+    },
+    {
+      "topic": "Dijkstra's Algorithm",
+      "count": 4
+    },
+    {
+      "topic": "Queue",
+      "count": 3
+    },
+    {
+      "topic": "DP on Trees",
+      "count": 3
+    },
+    {
+      "topic": "Data Stream",
+      "count": 3
+    },
+    {
+      "topic": "Topological Sort",
+      "count": 3
+    },
+    {
+      "topic": "Bucket Sort",
+      "count": 2
+    },
+    {
+      "topic": "Manacher",
+      "count": 2
+    },
+    {
+      "topic": "Floyd's Cycle Finding Algorithm",
+      "count": 2
+    },
+    {
+      "topic": "Enumeration",
+      "count": 2
+    },
+    {
+      "topic": "Simulation",
+      "count": 2
+    },
+    {
+      "topic": "Range Minimum/Maximum Query",
+      "count": 2
+    },
+    {
+      "topic": "Memoization",
+      "count": 2
+    },
+    {
+      "topic": "Quicksort",
+      "count": 2
+    },
+    {
+      "topic": "Quickselect",
+      "count": 2
+    },
+    {
+      "topic": "Boyer–Moore String-Search Algorithm",
+      "count": 2
+    },
+    {
+      "topic": "Rolling Hash",
+      "count": 2
+    },
+    {
+      "topic": "Hash Function",
+      "count": 2
+    },
+    {
+      "topic": "Binary Lifting",
+      "count": 2
+    },
+    {
+      "topic": "Lowest Common Ancestor",
+      "count": 2
+    },
+    {
+      "topic": "Bidirectional Search",
+      "count": 2
+    },
+    {
+      "topic": "Bipartite Graph",
+      "count": 2
+    },
+    {
+      "topic": "Trie",
+      "count": 1
+    },
+    {
+      "topic": "Merge Sort",
+      "count": 1
+    },
+    {
+      "topic": "Number Theory",
+      "count": 1
+    },
+    {
+      "topic": "Primality Test",
+      "count": 1
+    },
+    {
+      "topic": "Sieve Theory",
+      "count": 1
+    },
+    {
+      "topic": "Prime Number Sieve",
+      "count": 1
+    },
+    {
+      "topic": "Monotonic Queue",
+      "count": 1
+    },
+    {
+      "topic": "Iterator",
+      "count": 1
+    },
+    {
+      "topic": "Graph Coloring",
+      "count": 1
+    },
+    {
+      "topic": "Directed Acyclic Graph",
+      "count": 1
+    },
+    {
+      "topic": "Kosaraju's Algorithm",
+      "count": 1
+    },
+    {
+      "topic": "Tarjan's SCC Algorithm",
+      "count": 1
+    },
+    {
+      "topic": "Bellman–Ford Algorithm",
+      "count": 1
+    },
+    {
+      "topic": "Floyd–Warshall Algorithm",
+      "count": 1
+    },
+    {
+      "topic": "Biconnected Component",
+      "count": 1
+    },
+    {
+      "topic": "Bridge (Graph)",
+      "count": 1
+    },
+    {
+      "topic": "Minimax",
+      "count": 1
+    },
+    {
+      "topic": "Game Theory",
+      "count": 1
+    },
+    {
+      "topic": "Zero-Sum Game",
+      "count": 1
+    },
+    {
+      "topic": "Combinatorics",
+      "count": 1
+    }
+  ]
+}
